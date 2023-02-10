@@ -1,1 +1,1 @@
-See README.md at https://github.com/nycksw/ocd
+See README.md at [[https://github.com/nycksw/ocd]].
