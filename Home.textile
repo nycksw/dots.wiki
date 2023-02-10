@@ -1,3 +1,1 @@
-This is a version controlled repository for managing my personal dotfiles.
-
-http://blog.eater.org/2009/01/my-obsessive-compulsive-directory.html
+See README.md at https://github.com/nycksw/ocd
